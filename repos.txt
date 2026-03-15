@@ -1,0 +1,5 @@
+# Repository list for skogro
+# Add one repository URL per line
+# Lines starting with # are comments and will be ignored
+
+git@github.com:skogro/skogfelt.git
